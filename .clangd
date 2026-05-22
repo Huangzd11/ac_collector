@@ -1,0 +1,5 @@
+# 在未生成 compile_commands.json 时，为 clangd 提供最小包含路径
+CompileFlags:
+  Add:
+    - -Iinclude
+    - -std=c++17

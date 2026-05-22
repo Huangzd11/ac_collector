@@ -1,0 +1,13 @@
+{
+  "interval_sec": 60,
+  "enabled": true,
+  "periodic_report": true,
+  "broker": "tcp://127.0.0.1:1883",
+  "client_id": "spi_ac_cli",
+  "username": "",
+  "password": "",
+  "qos": 1,
+  "publish_topic": "/data/up",
+  "response_topic": "/data/up/response/acSample",
+  "subscribe_topic": "/data/down/request/acSample"
+}

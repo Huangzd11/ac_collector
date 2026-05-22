@@ -1,0 +1,8 @@
+build/
+build-*/
+toolchain/openwrt-gcc-8.3.0/
+ac_power.json
+*.o
+*.a
+compile_commands.json
+.cache/
